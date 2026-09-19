@@ -1,3 +1,4 @@
 *.npy
 *.csv
 ag-news-classificaion-dataset/
+*.h5
